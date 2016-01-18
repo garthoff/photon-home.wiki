@@ -16,6 +16,7 @@ version 1.7.x
 
 #### LDR (Light measuring)
 Many of the Photons have an LDR sensor to measure and log the light situation in the room.
+We need a 10 kOhm resistor between de LDR and de GND.
 
 #### RGB LED strip (color LED light)
 A 12V RGB LED strip is connected to a Photon which can be controlled over the internet.
