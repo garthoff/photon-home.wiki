@@ -6,11 +6,24 @@ Connected to the Photons are sensors and other hardware.
 ## OpenHAB
 version 1.7.x
 
+## RESTfull 
+T.B.D.
+
+## MQTT
+T.B.D.
+
 ## Hardware
 
 ### Raspberry Pi (version B)
 
 ### Particle Photon
+
+**External links:**
+https://www.openhomeautomation.net/cloud-data-logger-particle-photon/
+
+### ESP8266###
+
+
 
 ### Sensors and peripheral
 
@@ -18,10 +31,34 @@ version 1.7.x
 Many of the Photons have an LDR sensor to measure and log the light situation in the room.
 We need a 10 kOhm resistor between de LDR and de GND.
 
+**External links:**
+http://www.instructables.com/id/How-to-Use-a-Light-Dependent-Resistor-LDR/
+
+
 #### RGB LED strip (color LED light)
 A 12V RGB LED strip is connected to a Photon which can be controlled over the internet.
 It is possible to control the color of the light of the strip.
 It is possible to turn LED on/off and to control (dim) the light brightness. 
+
+**Components**
+3x TIP120 / 3x TIP31 / 3x ZTX689B 
+3x 100 Ohm , 220 Ohm Resistor 
+1x 12V adaptor
+1x 12V -> 5V Polulu D24V10F5 (option)
+
+
+
+**External links:**
+* https://learn.adafruit.com/rgb-led-strips/usage
+* https://community.particle.io/t/wifi-led-driver/12835/7
+http://blog.falafel.com/controlling-an-rgb-led-on-a-photon-with-a-uwa-color-picker/
+https://github.com/adafruit/LPD8806
+https://github.com/adafruit/HL1606-LED-Strip-PWM
+https://community.particle.io/t/pwm-rgb-led-on-the-photon/14941
+http://mitchtech.net/raspberry-pi-pwm-rgb-led-strip/
+http://www.instructables.com/id/RGB-LED-Strip-Controller/
+https://community.particle.io/t/wiring-to-drive-an-rgb-led-strip/3888
+https://upverter.com/happymeerkat/3b8cb71b986b611b/Spark-Led/
 
 #### White LED strip (white LED light)
 A 12V LED strip is connected to a Photon which can be controlled over the internet.
