@@ -120,6 +120,7 @@ Sensor to check whether a door/window is open or closed.
 
 **External links:**
 http://iot-playground.com/nrf24l01-low-power-door-window-sensor
+http://iot-playground.com/esp8266-door-window-sensor-nodemcu-lua-no-arduino
 
 #### DoorBell (two wires)
 T.B.D
