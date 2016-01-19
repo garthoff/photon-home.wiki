@@ -30,6 +30,8 @@ http://www.instructables.com/id/Using-the-ESP8266-module/
 http://www.instructables.com/id/ESP8266-WiFi-Shield-for-Arduino-and-other-micros/
 http://makezine.com/2015/04/01/esp8266-5-microcontroller-wi-fi-now-arduino-compatible/
 
+http://benlo.com/esp8266/
+
 ### Sensors and peripheral
 
 #### LDR (Light measuring)
@@ -117,6 +119,10 @@ http://iot-playground.com/esp8266-air-pressure-and-weather-forecast-sensor
 
 #### DoorContact Sensor (MC-38)
 Sensor to check whether a door/window is open or closed.
+
+**Components**
+1x Reed relay (MC-38)
+1x 100nF ceramic capacitor
 
 **External links:**
 http://iot-playground.com/nrf24l01-low-power-door-window-sensor
