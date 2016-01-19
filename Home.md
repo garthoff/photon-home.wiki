@@ -33,24 +33,32 @@ http://iot-playground.com/esp8266-led-dimmer
 #### PIR (motion detection)
 Several Photons have a PIR attached to sense motion. Upon motion it is possible to e.g. turn on a LED strip or send an alert.
 
+**External links:**
+http://iot-playground.com/esp8266-wifi-pir-motion-sensor
+
 #### DS18S20 (Temperature)
 Many of the Photons have a temperature sensor to measure and log the temperature in the room.
+
+**External links:**
+http://iot-playground.com/esp8266-wifi-ds18b20-temperature-sensor
 
 #### IR LED Receiver (TSOP-????)
 To send a command to the system an IR LED receiver can be added. 
 
 #### IR LED Transmitter ()
-T.B.D
+To transmit a command via IR e.g. to turn off the TV.
 
 #### DHT22 (Temperature and humidity sensor)
 T.B.D
 
 #### BMP180 (Barometer, Temperature)
-T.B.D
+To measure the air pressure and temperature e.g. to forecast the weather.
+
+**External links:**
+http://iot-playground.com/esp8266-air-pressure-and-weather-forecast-sensor
 
 #### DoorContact Sensor (MC-38)
 Sensor to check whether a door/window is open or closed.
-T.B.D
 
 **External links:**
 http://iot-playground.com/nrf24l01-low-power-door-window-sensor
