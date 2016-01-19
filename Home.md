@@ -23,7 +23,12 @@ https://www.openhomeautomation.net/cloud-data-logger-particle-photon/
 
 ### ESP8266###
 
-
+**External links:**
+http://www.esp8266.com/
+http://iot-playground.com/component/tags/tag/11-esp8266
+http://www.instructables.com/id/Using-the-ESP8266-module/
+http://www.instructables.com/id/ESP8266-WiFi-Shield-for-Arduino-and-other-micros/
+http://makezine.com/2015/04/01/esp8266-5-microcontroller-wi-fi-now-arduino-compatible/
 
 ### Sensors and peripheral
 
@@ -102,7 +107,7 @@ To measure temperature and humidity
 
 **External links**
 http://akizukidenshi.com/download/ds/aosong/DHT11.pdf
-
+http://iot-playground.com/2-uncategorised/70-esp8266-wifi-dht22-humidity-sensor-easyiot-cloud-rest-api
 
 #### BMP180 (Barometer, Temperature)
 To measure the air pressure and temperature e.g. to forecast the weather.
