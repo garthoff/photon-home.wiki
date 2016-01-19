@@ -31,6 +31,10 @@ https://www.openhomeautomation.net/cloud-data-logger-particle-photon/
 Many of the Photons have an LDR sensor to measure and log the light situation in the room.
 We need a 10 kOhm resistor between de LDR and de GND.
 
+**Components**
+1x LDR
+1x 10kOhm resistor
+
 **External links:**
 http://www.instructables.com/id/How-to-Use-a-Light-Dependent-Resistor-LDR/
 
@@ -70,6 +74,10 @@ http://iot-playground.com/esp8266-led-dimmer
 #### PIR (motion detection)
 Several Photons have a PIR attached to sense motion. Upon motion it is possible to e.g. turn on a LED strip or send an alert.
 
+**Components**
+1x PIR 
+
+
 **External links:**
 http://iot-playground.com/esp8266-wifi-pir-motion-sensor
 
@@ -85,8 +93,16 @@ To send a command to the system an IR LED receiver can be added.
 #### IR LED Transmitter ()
 To transmit a command via IR e.g. to turn off the TV.
 
-#### DHT22 (Temperature and humidity sensor)
-T.B.D
+#### DHT22 / DHT11 (Temperature and humidity sensor)
+To measure temperature and humidity 
+
+**Components**
+1x resistor ?? Ohm
+1x DHTxx sensor
+
+**External links**
+http://akizukidenshi.com/download/ds/aosong/DHT11.pdf
+
 
 #### BMP180 (Barometer, Temperature)
 To measure the air pressure and temperature e.g. to forecast the weather.
