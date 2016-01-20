@@ -203,11 +203,18 @@ Real-Time Clock
 * http://www.disk91.com/2013/technology/hardware/rf433-different-receiver-in-test/ (HW)
 * http://www.princetronics.com/how-to-read-433-mhz-codes-w-raspberry-pi-433-mhz-receiver/ (Decoding)
 * http://www.susa.net/wordpress/2012/08/raspberry-pi-reading-wh1081-weather-sensors-using-an-rfm01-and-rfm12b/ (Decoding Weather Sensors) 
-
+* https://github.com/Cactusbone/ookDecoder (OOK)
+* https://github.com/CapnBry/Powermon433 (OOK)
+* https://github.com/ninjablocks/433Utils/tree/master/RPi_utils (RPi RF Sniffer)  || https://github.com/ninjablocks/433Utils
+* https://code.google.com/p/rc-switch/   ||  https://github.com/r10r/rcswitch-pi
+* 
 
 
 
 ### Information 
+* http://abyz.co.uk/rpi/pigpio/piscope.html (Pi Scope)
+* http://www.raspberrypi.org/forums/viewtopic.php?t=79978&p=570023 
+* http://www.pilight.org/
 
 #### Libraries
 * https://arduino-info.wikispaces.com/Arduino-Libraries
