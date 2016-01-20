@@ -95,11 +95,26 @@ Several Photons have a PIR attached to sense motion. Upon motion it is possible 
 #### DS18S20 (Temperature)
 Many of the Photons have a temperature sensor to measure and log the temperature in the room.
 
+**Components**
+* 1x DS18S20 sensor
+* 1x 4.7 kOhm resistor
+
 **External links:**
 * http://iot-playground.com/esp8266-wifi-ds18b20-temperature-sensor
+* http://stuff.nekhbet.ro/2009/08/23/how-to-use-the-ds18s20-and-ds18b20-temperature-sensors-with-arduino.html
+* http://datasheets.maxim-ic.com/en/ds/DS18S20.pdf
+* https://arduino-info.wikispaces.com/Brick-Temperature-DS18B20
 
-#### IR LED Receiver (TSOP-????)
+#### IR LED Receiver 
 To send a command to the system an IR LED receiver can be added. 
+
+**Components**
+* 1x TSOP-???? sensor
+
+**External links**
+* https://arduino-info.wikispaces.com/IR-RemoteControl
+* http://www.sbprojects.com/knowledge/ir/index.php
+
 
 #### IR LED Transmitter ()
 To transmit a command via IR e.g. to turn off the TV.
@@ -109,7 +124,7 @@ To measure temperature and humidity
 
 **Components**
 * 1x resistor ?? Ohm
-* 1x DHTxx sensor
+* 1x DHT11 / DHT22 sensor
 
 **External links**
 * http://akizukidenshi.com/download/ds/aosong/DHT11.pdf
@@ -117,6 +132,9 @@ To measure temperature and humidity
 
 #### BMP180 (Barometer, Temperature)
 To measure the air pressure and temperature e.g. to forecast the weather.
+
+**Components**
+* 1x BMP180 or BMP85 sensor (breakoutboard)
 
 **External links:**
 * http://iot-playground.com/esp8266-air-pressure-and-weather-forecast-sensor
@@ -135,9 +153,17 @@ Sensor to check whether a door/window is open or closed.
 #### DoorBell (two wires)
 T.B.D
 
-
-#### Relay switch #### 
+#### Relay switch 
 Relay to switch 220/230V current.
 
 **External links:**
 * http://iot-playground.com/esp8266-relay-switch
+
+#### NRFL01 (Wireless 2.4GHz communication)
+
+**Components**
+* NRFL01 board
+
+**External links**
+* https://arduino-info.wikispaces.com/Nrf24L01-2.4GHz-HowTo
+* https://arduino-info.wikispaces.com/nRF24L01-RF24-Examples
