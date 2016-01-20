@@ -19,18 +19,17 @@ T.B.D.
 ### Particle Photon
 
 **External links:**
--https://www.openhomeautomation.net/cloud-data-logger-particle-photon/
+* https://www.openhomeautomation.net/cloud-data-logger-particle-photon/
 
 ### ESP8266###
 
 **External links:**
--http://www.esp8266.com/
--http://iot-playground.com/component/tags/tag/11-esp8266
--http://www.instructables.com/id/Using-the-ESP8266-module/
--http://www.instructables.com/id/ESP8266-WiFi-Shield-for-Arduino-and-other-micros/
--http://makezine.com/2015/04/01/esp8266-5-microcontroller-wi-fi-now-arduino-compatible/
-
--http://benlo.com/esp8266/
+* http://www.esp8266.com/
+* http://iot-playground.com/component/tags/tag/11-esp8266
+* http://www.instructables.com/id/Using-the-ESP8266-module/
+* http://www.instructables.com/id/ESP8266-WiFi-Shield-for-Arduino-and-other-micros/
+* http://makezine.com/2015/04/01/esp8266-5-microcontroller-wi-fi-now-arduino-compatible/
+* http://benlo.com/esp8266/
 
 ### Sensors and peripheral
 
@@ -39,8 +38,8 @@ Many of the Photons have an LDR sensor to measure and log the light situation in
 We need a 10 kOhm resistor between de LDR and de GND.
 
 **Components**
--1x LDR
--1x 10kOhm resistor
+* 1x LDR
+* 1x 10kOhm resistor
 
 **External links:**
 http://www.instructables.com/id/How-to-Use-a-Light-Dependent-Resistor-LDR/
@@ -52,52 +51,52 @@ It is possible to control the color of the light of the strip.
 It is possible to turn LED on/off and to control (dim) the light brightness. 
 
 **Components**
--3x TIP120 / 3x TIP31 / 3x ZTX689B 
--3x 100 Ohm , 220 Ohm Resistor 
--1x 12V adaptor
--1x 12V -> 5V Polulu D24V10F5 (option)
+* 3x TIP120 / 3x TIP31 / 3x ZTX689B 
+* 3x 100 Ohm , 220 Ohm Resistor 
+* 1x 12V adaptor
+* 1x 12V -> 5V Polulu D24V10F5 (option)
 
 
 
 **External links:**
 * https://learn.adafruit.com/rgb-led-strips/usage
 * https://community.particle.io/t/wifi-led-driver/12835/7
--http://blog.falafel.com/controlling-an-rgb-led-on-a-photon-with-a-uwa-color-picker/
--https://github.com/adafruit/LPD8806
--https://github.com/adafruit/HL1606-LED-Strip-PWM
--https://community.particle.io/t/pwm-rgb-led-on-the-photon/14941
--http://mitchtech.net/raspberry-pi-pwm-rgb-led-strip/
--http://www.instructables.com/id/RGB-LED-Strip-Controller/
--https://community.particle.io/t/wiring-to-drive-an-rgb-led-strip/3888
--https://upverter.com/happymeerkat/3b8cb71b986b611b/Spark-Led/
+* http://blog.falafel.com/controlling-an-rgb-led-on-a-photon-with-a-uwa-color-picker/
+* https://github.com/adafruit/LPD8806
+* https://github.com/adafruit/HL1606-LED-Strip-PWM
+* https://community.particle.io/t/pwm-rgb-led-on-the-photon/14941
+* http://mitchtech.net/raspberry-pi-pwm-rgb-led-strip/
+* http://www.instructables.com/id/RGB-LED-Strip-Controller/
+* https://community.particle.io/t/wiring-to-drive-an-rgb-led-strip/3888
+* https://upverter.com/happymeerkat/3b8cb71b986b611b/Spark-Led/
 
 #### White LED strip (white LED light)
 A 12V LED strip is connected to a Photon which can be controlled over the internet.
 It is possible to turn LED on/off and to control (dim) the light brightness.
 
 **Components**
--3x TIP120 / 3x TIP31 / 3x ZTX689B 
--3x 100 Ohm , 220 Ohm Resistor 
--1x 12V adaptor
+* 3x TIP120 / 3x TIP31 / 3x ZTX689B 
+* 3x 100 Ohm , 220 Ohm Resistor 
+* 1x 12V adaptor
 
 **External links:**
--http://iot-playground.com/esp8266-led-dimmer
+* http://iot-playground.com/esp8266-led-dimmer
 
 #### PIR (motion detection)
 Several Photons have a PIR attached to sense motion. Upon motion it is possible to e.g. turn on a LED strip or send an alert.
 
 **Components**
--1x PIR 
+* 1x PIR 
 
 
 **External links:**
-http://iot-playground.com/esp8266-wifi-pir-motion-sensor
+* http://iot-playground.com/esp8266-wifi-pir-motion-sensor
 
 #### DS18S20 (Temperature)
 Many of the Photons have a temperature sensor to measure and log the temperature in the room.
 
 **External links:**
-- http://iot-playground.com/esp8266-wifi-ds18b20-temperature-sensor
+* http://iot-playground.com/esp8266-wifi-ds18b20-temperature-sensor
 
 #### IR LED Receiver (TSOP-????)
 To send a command to the system an IR LED receiver can be added. 
@@ -109,29 +108,29 @@ To transmit a command via IR e.g. to turn off the TV.
 To measure temperature and humidity 
 
 **Components**
-- 1x resistor ?? Ohm
-- 1x DHTxx sensor
+* 1x resistor ?? Ohm
+* 1x DHTxx sensor
 
 **External links**
-http://akizukidenshi.com/download/ds/aosong/DHT11.pdf
-http://iot-playground.com/2-uncategorised/70-esp8266-wifi-dht22-humidity-sensor-easyiot-cloud-rest-api
+* http://akizukidenshi.com/download/ds/aosong/DHT11.pdf
+* http://iot-playground.com/2-uncategorised/70-esp8266-wifi-dht22-humidity-sensor-easyiot-cloud-rest-api
 
 #### BMP180 (Barometer, Temperature)
 To measure the air pressure and temperature e.g. to forecast the weather.
 
 **External links:**
-http://iot-playground.com/esp8266-air-pressure-and-weather-forecast-sensor
+* http://iot-playground.com/esp8266-air-pressure-and-weather-forecast-sensor
 
 #### DoorContact Sensor (MC-38)
 Sensor to check whether a door/window is open or closed.
 
 **Components**
-1x Reed relay (MC-38)
-1x 100nF ceramic capacitor
+* 1x Reed relay (MC-38)
+* 1x 100nF ceramic capacitor
 
 **External links:**
-http://iot-playground.com/nrf24l01-low-power-door-window-sensor
-http://iot-playground.com/esp8266-door-window-sensor-nodemcu-lua-no-arduino
+* http://iot-playground.com/nrf24l01-low-power-door-window-sensor
+* http://iot-playground.com/esp8266-door-window-sensor-nodemcu-lua-no-arduino
 
 #### DoorBell (two wires)
 T.B.D
@@ -141,4 +140,4 @@ T.B.D
 Relay to switch 220/230V current.
 
 **External links:**
-http://iot-playground.com/esp8266-relay-switch
+* http://iot-playground.com/esp8266-relay-switch
