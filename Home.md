@@ -1,13 +1,37 @@
 #Welcome to the photon-home wiki!
 ## Overview
-This wiki will describe an OpenHAB domotica setup which makes use of several Photon Wifi microprocessor boards.
-Connected to the Photons are sensors and other hardware. 
+This wiki will describe an (OpenHAB) domotica setup which makes use of several Photon Wifi microprocessor boards / ESP8266 / Arduino + NRFL01.
+
+**External links:**
+* http://www.homeautomationforgeeks.com/guides.shtml
+* http://www.raspberrypi-spy.co.uk/2015/06/basic-temperature-logging-to-the-internet-with-raspberry-pi/
+* https://medium.com/@rotemtam/build-a-homemade-spying-machine-with-a-raspberry-pi-firebase-and-some-python-9ef74bec301c#.133q3uti6
+
 
 ## OpenHAB
 version 1.7.x
 
+**External links:**
+* https://community.openhab.org/t/cpu-temp-solved/4197/7
+* http://forum.mysensors.org/topic/1238/how-to-receive-data-on-openhab-using-udp-solved/2
+* http://www.makeuseof.com/tag/getting-started-openhab-home-automation-raspberry-pi/
+* http://www.element14.com/community/community/design-challenges/forget-me-not/blog/2014/08/05/how-to-installing-openhab-on-the-raspberry-pi
+* https://github.com/HomeAutomationForGeeks/openhab-controlpanel
+* https://community.spiceworks.com/how_to/116586-how-to-install-openhab-on-a-raspberry-pi-rpi
+* https://github.com/openhab/openhab/wiki/Transformations#java-script-transformation-service
+* http://www.ingeniousfool.net/openhab/bindings
+* https://github.com/openhab/openhab/wiki/Http-Binding
+* https://github.com/openhab/openhab/wiki/How-To-Implement-A-Binding
+* https://community.openhab.org/t/built-in-udp-config/1131/4
+* http://www.homeautomationforgeeks.com/project/openhab.shtml
+
 ## RESTfull 
-T.B.D.
+**External links:**
+* https://github.com/openhab/openhab/wiki/Samples-REST
+* https://code.google.com/p/openhab-samples/wiki/RESTExamples
+* https://github.com/openhab/openhab/wiki/REST-API
+* https://github.com/onmachine/sensall/tree/gh-pages/sketches
+
 
 ## MQTT
 > _MQTT is a machine-to-machine (M2M)/"Internet of Things" connectivity protocol. It was designed as an extremely lightweight publish/subscribe messaging transport._
@@ -16,15 +40,23 @@ T.B.D.
 * http://mqtt.org/
 * https://en.wikipedia.org/wiki/MQTT
 * http://mosquitto.org/
+* http://www.homeautomationforgeeks.com/MQTTController.shtml
+* http://forum.mysensors.org/topic/302/openhab-mqtt-tips-hints/8
 
 ## Hardware
 
 ### Raspberry Pi (version B)
 
+**External links:**
+* http://www.hertaville.com/introduction-to-accessing-the-raspberry-pis-gpio-in-c.html (GPIO)
+
 ### Particle Photon
 
 **External links:**
 * https://www.openhomeautomation.net/cloud-data-logger-particle-photon/
+* https://github.com/llad/spark-restclient/tree/master/examples
+* https://www.hackster.io/yleguesse/spark-core-smart-air-conditioner-c147db
+* 
 
 ### ESP8266###
 
