@@ -10,7 +10,12 @@ version 1.7.x
 T.B.D.
 
 ## MQTT
-T.B.D.
+> _MQTT is a machine-to-machine (M2M)/"Internet of Things" connectivity protocol. It was designed as an extremely lightweight publish/subscribe messaging transport._
+
+**External links**
+* http://mqtt.org/
+* https://en.wikipedia.org/wiki/MQTT
+* http://mosquitto.org/
 
 ## Hardware
 
