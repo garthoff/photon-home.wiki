@@ -25,6 +25,8 @@ version 1.7.x
 * https://community.openhab.org/t/built-in-udp-config/1131/4
 * http://www.homeautomationforgeeks.com/project/openhab.shtml
 
+* https://openhardwarecoza.wordpress.com/2015/03/29/openhab-mqtt-arduino-and-esp8266-part-1-setting-up-your-environment/
+
 ## RESTfull 
 **External links:**
 * https://github.com/openhab/openhab/wiki/Samples-REST
