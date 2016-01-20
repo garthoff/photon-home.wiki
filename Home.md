@@ -167,3 +167,21 @@ Relay to switch 220/230V current.
 **External links**
 * https://arduino-info.wikispaces.com/Nrf24L01-2.4GHz-HowTo
 * https://arduino-info.wikispaces.com/nRF24L01-RF24-Examples
+
+### Information 
+
+#### Libraries
+* https://arduino-info.wikispaces.com/Arduino-Libraries
+* https://arduino-info.wikispaces.com/Arduino-Libraries#NewLib
+* https://arduino-info.wikispaces.com/CombiningArduinoSketches
+* http://arduino.cc/en/Reference/Libraries
+
+
+#### Input / Output 
+* https://arduino-info.wikispaces.com/Analog-Output
+
+#### Cables
+* http://arduino-info.wikispaces.com/Cables
+
+#### LCD
+* http://arduino-info.wikispaces.com/LCD-Blue-I2C
