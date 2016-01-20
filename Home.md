@@ -114,11 +114,12 @@ Many of the Photons have a temperature sensor to measure and log the temperature
 To send a command to the system an IR LED receiver can be added. 
 
 **Components**
-* 1x TSOP-1838 sensor
+* 1x TSOP-1838 sensor / 1x TSOP-38238 sensor
 
 **External links**
 * https://arduino-info.wikispaces.com/IR-RemoteControl
 * http://www.sbprojects.com/knowledge/ir/index.php
+* https://learn.adafruit.com/ir-sensor
 
 
 #### IR LED Transmitter ()
