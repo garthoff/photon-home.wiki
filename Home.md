@@ -207,7 +207,7 @@ Real-Time Clock
 * https://github.com/CapnBry/Powermon433 (OOK)
 * https://github.com/ninjablocks/433Utils/tree/master/RPi_utils (RPi RF Sniffer)  || https://github.com/ninjablocks/433Utils
 * https://code.google.com/p/rc-switch/   ||  https://github.com/r10r/rcswitch-pi
-* 
+* http://shop.ninjablocks.com/blogs/how-to/7501042-adding-rf-433mhz-to-your-arduino (Arduino)
 
 
 
