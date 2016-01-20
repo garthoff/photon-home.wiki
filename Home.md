@@ -168,6 +168,18 @@ Relay to switch 220/230V current.
 * https://arduino-info.wikispaces.com/Nrf24L01-2.4GHz-HowTo
 * https://arduino-info.wikispaces.com/nRF24L01-RF24-Examples
 
+
+#### RTC (DS1307)
+Real-Time Clock 
+
+**Components**
+* DS1307 (board)
+
+**External links**
+* https://arduino-info.wikispaces.com/DS1307_RealTime_Clock_Brick
+* http://github.com/adafruit/RTClib
+
+
 ### Information 
 
 #### Libraries
@@ -178,7 +190,11 @@ Relay to switch 220/230V current.
 
 
 #### Input / Output 
-* https://arduino-info.wikispaces.com/Analog-Output
+* https://arduino-info.wikispaces.com/Analog-Output (Analog)
+* http://www.makingthings.com/documentation
+* https://arduino-info.wikispaces.com/PWM  (PWM)
+* https://arduino-info.wikispaces.com/Arduino-PWM-Frequency (PWM)
+* 
 
 #### Cables
 * http://arduino-info.wikispaces.com/Cables
