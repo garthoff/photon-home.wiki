@@ -61,8 +61,6 @@ It is possible to turn LED on/off and to control (dim) the light brightness.
 * 1x 12V adaptor
 * 1x 12V -> 5V Polulu D24V10F5 (option)
 
-
-
 **External links:**
 * https://learn.adafruit.com/rgb-led-strips/usage
 * https://community.particle.io/t/wifi-led-driver/12835/7
@@ -92,7 +90,6 @@ Several Photons have a PIR attached to sense motion. Upon motion it is possible 
 
 **Components**
 * 1x PIR 
-
 
 **External links:**
 * http://iot-playground.com/esp8266-wifi-pir-motion-sensor
@@ -174,7 +171,6 @@ Relay to switch 220/230V current.
 * https://arduino-info.wikispaces.com/Nrf24L01-2.4GHz-HowTo
 * https://arduino-info.wikispaces.com/nRF24L01-RF24-Examples
 
-
 #### RTC (DS1307)
 Real-Time Clock 
 
@@ -184,6 +180,18 @@ Real-Time Clock
 **External links**
 * https://arduino-info.wikispaces.com/DS1307_RealTime_Clock_Brick
 * http://github.com/adafruit/RTClib
+
+
+#### 433MHz RF RX/TX
+433MHz communication to send and receive signals from 3rd party devices.
+
+**Components**
+* 433MHz receiver
+* 433MHz transmitter
+
+**External links**
+* 
+
 
 
 ### Information 
