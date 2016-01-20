@@ -190,7 +190,20 @@ Real-Time Clock
 * 433MHz transmitter
 
 **External links**
-* 
+* https://www.raspberrypi.org/forums/viewtopic.php?f=37&t=108152 (RPi)
+* https://www.raspberrypi.org/forums/viewtopic.php?f=37&t=92627 (RPi)
+* https://www.raspberrypi.org/forums/viewtopic.php?f=37&t=84168 (RPi)
+* https://www.raspberrypi.org/forums/viewtopic.php?f=37&t=58127 (RPi)
+* http://shop.ninjablocks.com/blogs/how-to/7506204-adding-433-to-your-raspberry-pi (RPi)
+* http://cdn.disk91.com/wp-content/uploads/2013/10/RcOok.zip (RPi)
+* http://www.disk91.com/2013/technology/hardware/oregon-scientific-sensors-with-raspberry-pi/ (Oregon / RPi)
+* http://www.disk91.com/2015/technology/systems/rf433-raspberry-pi-gpio-kernel-driver-for-interrupt-management/ (RPi)
+* http://www.disk91.com/2014/technology/internet-of-things-technology/getting-start-with-rfrpi-card-v1-0-rf433-for-raspberry-pi/ (RPi)
+* http://hackspark.fr/fr/433mhz-rf-link-kit.html (HW)
+* http://www.disk91.com/2013/technology/hardware/rf433-different-receiver-in-test/ (HW)
+* http://www.princetronics.com/how-to-read-433-mhz-codes-w-raspberry-pi-433-mhz-receiver/ (Decoding)
+* http://www.susa.net/wordpress/2012/08/raspberry-pi-reading-wh1081-weather-sensors-using-an-rfm01-and-rfm12b/ (Decoding Weather Sensors) 
+
 
 
 
