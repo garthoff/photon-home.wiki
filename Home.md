@@ -191,7 +191,6 @@ To measure temperature and humidity
 * http://microcontrollerkits.blogspot.nl/2015/05/arduino-esp8266-sensor-IoT-Thingspeak.html
 * http://code.primaryblogs.net/2015/02/19/arduino-dht11-temp-sensor/
 
-
 #### BMP180 (Barometer, Temperature)
 To measure the air pressure and temperature e.g. to forecast the weather.
 
@@ -273,7 +272,8 @@ Real-Time Clock
 * http://shop.ninjablocks.com/blogs/how-to/7501042-adding-rf-433mhz-to-your-arduino (Arduino)
 * http://shop.ninjablocks.com/blogs/how-to/7506204-adding-433-to-your-raspberry-pi (RPi)
 
-
+#### Dumb meter
+* http://www.smartofthehome.com/2013/09/dumb-meters-arduino/
 
 
 ### Information 
