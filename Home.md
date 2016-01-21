@@ -60,13 +60,17 @@ version 1.7.x
 * https://www.hackster.io/yleguesse/spark-core-smart-air-conditioner-c147db
 * 
 
-### Arduino Mini Pro 386 
+### Arduino Mini Pro 328
 There are two version of the Pro Mini. 
 1) runs at 3.3V and 8 MHz
 2) runs at 5V and 16 MHz
 
 **External links:**
 * http://www.engineersgarage.com/electronic-components/arduino-pro-mini-pinout
+* http://adlerweb.deviantart.com/art/Arduino-R-like-Pro-Mini-Pinout-Diagram-555078152
+
+* http://adlerweb.deviantart.com/art/N-Ch-MOSFET-IRFZ44N-an-Arduino-Pro-Mini-552434059 
+
 
 ### ESP8266###
 
@@ -79,7 +83,9 @@ There are two version of the Pro Mini.
 * http://benlo.com/esp8266/
 * http://www.hobbyist.co.nz/?q=esp8266-firmware-update
 * http://microcontrollerkits.blogspot.nl/2015/05/arduino-esp8266-sensor-IoT-Thingspeak.html
+* http://adlerweb.deviantart.com/art/ESP8266-ESP-201-Module-Pinout-Diagram-Cheat-Sheet-575951137
 
+* http://michaelteeuw.nl/post/113107637802/esp8266-no-strings-attached 
 
 ### Sensors and peripheral
 
@@ -183,6 +189,8 @@ To measure temperature and humidity
 * http://akizukidenshi.com/download/ds/aosong/DHT11.pdf
 * http://iot-playground.com/2-uncategorised/70-esp8266-wifi-dht22-humidity-sensor-easyiot-cloud-rest-api
 * http://microcontrollerkits.blogspot.nl/2015/05/arduino-esp8266-sensor-IoT-Thingspeak.html
+* http://code.primaryblogs.net/2015/02/19/arduino-dht11-temp-sensor/
+
 
 #### BMP180 (Barometer, Temperature)
 To measure the air pressure and temperature e.g. to forecast the weather.
@@ -232,6 +240,10 @@ Real-Time Clock
 * https://arduino-info.wikispaces.com/DS1307_RealTime_Clock_Brick
 * http://github.com/adafruit/RTClib
 
+#### TSL2561 Luminosity sensor
+
+**External links**
+* http://code.primaryblogs.net/2015/03/23/using-a-tsl2561-luminosity-sensor-on-arduino/
 
 #### 433MHz RF RX/TX
 433MHz communication to send and receive signals from 3rd party devices.
