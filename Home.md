@@ -60,6 +60,14 @@ version 1.7.x
 * https://www.hackster.io/yleguesse/spark-core-smart-air-conditioner-c147db
 * 
 
+### Arduino Mini Pro 386 
+There are two version of the Pro Mini. 
+1) runs at 3.3V and 8 MHz
+2) runs at 5V and 16 MHz
+
+**External links:**
+* http://www.engineersgarage.com/electronic-components/arduino-pro-mini-pinout
+
 ### ESP8266###
 
 **External links:**
