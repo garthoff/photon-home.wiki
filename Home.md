@@ -87,6 +87,8 @@ There are two version of the Pro Mini.
 
 * http://michaelteeuw.nl/post/113107637802/esp8266-no-strings-attached 
 
+* http://blog.huntgang.com/2015/01/20/arduino-esp8266-tutorial-web-server-monitor-example/
+
 ### Sensors and peripheral
 
 #### LDR (Light measuring)
@@ -273,8 +275,18 @@ Real-Time Clock
 * http://shop.ninjablocks.com/blogs/how-to/7506204-adding-433-to-your-raspberry-pi (RPi)
 
 #### Dumb meter
-* http://www.smartofthehome.com/2013/09/dumb-meters-arduino/
+**Components**
+* TCRT5000
+* 2 kOhm en 100 Ohm
 
+**External links**
+* http://www.smartofthehome.com/2013/09/dumb-meters-arduino/
+* http://juerd.nl/site.plp/kwh
+
+* https://github.com/Juerd/kWh/
+* http://blog.huntgang.com/2014/06/17/arduino-tcrt5000-build-ir-sensor/
+
+* (GAS) http://sustburbia.blogspot.nl/2010/10/gas-meters-revisited.html
 
 ### Information 
 * http://abyz.co.uk/rpi/pigpio/piscope.html (Pi Scope)
