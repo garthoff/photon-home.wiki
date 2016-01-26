@@ -137,6 +137,7 @@ It is possible to turn LED on/off and to control (dim) the light brightness.
 
 **External links:**
 * http://iot-playground.com/esp8266-led-dimmer
+http://blog.quindorian.org/2014/12/esp8266-wifi-led-dimmer-part-1-of-x.html
 
 #### PIR (motion detection)
 Several Photons have a PIR attached to sense motion. Upon motion it is possible to e.g. turn on a LED strip or send an alert.
